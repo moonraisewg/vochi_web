@@ -6,8 +6,8 @@ import { useLang } from "@/components/LangProvider";
 import type { Lang } from "@/components/Nav";
 import type { ReactNode } from "react";
 
-const EFFECTIVE_DATE = "10 tháng 12, 2026";
-const EFFECTIVE_DATE_EN = "December 10, 2026";
+const EFFECTIVE_DATE = "11 tháng 12, 2026";
+const EFFECTIVE_DATE_EN = "December 11, 2026";
 
 const COPY: Record<
   Lang,
@@ -26,7 +26,7 @@ const COPY: Record<
         body: (
           <>
             <p>
-              Ứng dụng: Slipday (Android, gói xyz.vochi.slipday). Slipday in một tờ biên lai thời gian bạn dùng điện thoại trong giờ làm bạn đặt. Lịch sử sử dụng nằm trên điện thoại của bạn. Chúng tôi không có tài khoản và không có máy chủ, nên không bao giờ nhận được dữ liệu đó. Ứng dụng có quảng cáo không bắt buộc từ Google AdMob, và Google thu thập một số dữ liệu thiết bị cho quảng cáo.
+              Ứng dụng: Slipday (Android, gói xyz.vochi.slipday). Slipday in một tờ biên lai thời gian bạn dùng điện thoại trong giờ làm bạn đặt. Lịch sử sử dụng nằm trên điện thoại của bạn. Chúng tôi không có tài khoản và không có máy chủ, nên không bao giờ nhận được dữ liệu đó. Ứng dụng không có quảng cáo, không có công cụ phân tích hay theo dõi nào, nên không dữ liệu nào rời khỏi điện thoại trừ khi bạn tự chia sẻ biên lai.
             </p>
           </>
         ),
@@ -52,52 +52,37 @@ const COPY: Record<
         ),
       },
       {
-        h: "4. Quảng cáo (Google AdMob)",
-        body: (
-          <>
-            <p>Slipday có quảng cáo có thưởng, không bắt buộc, từ Google AdMob. Để phục vụ quảng cáo, phân tích và chống gian lận, Google có thể thu thập:</p>
-            <ul className="list-disc space-y-1 pl-5">
-              <li>địa chỉ IP của thiết bị, từ đó suy ra vị trí gần đúng;</li>
-              <li>mã quảng cáo và mã app set;</li>
-              <li>cách bạn tương tác với quảng cáo;</li>
-              <li>dữ liệu lỗi và chẩn đoán.</li>
-            </ul>
-            <p>Google giải thích tại <a className="underline" href="https://policies.google.com/technologies/partner-sites?hl=vi">policies.google.com/technologies/partner-sites</a>. Ở những nơi luật yêu cầu, ứng dụng xin đồng ý qua biểu mẫu của Google. Bạn có thể đổi lựa chọn sau trong Cài đặt → Tùy chọn quyền riêng tư quảng cáo.</p>
-          </>
-        ),
-      },
-      {
-        h: "5. Thông báo",
+        h: "4. Thông báo",
         body: (
           <p>Nếu bạn bật "Nhắc hằng ngày", điện thoại sẽ hiện thông báo vào giờ bạn chọn. Lịch nhắc đặt ngay trên điện thoại, không qua máy chủ.</p>
         ),
       },
       {
-        h: "6. Xóa dữ liệu",
+        h: "5. Xóa dữ liệu",
         body: (
           <p>Ứng dụng không có tài khoản nào để xóa. Gỡ Slipday sẽ xóa toàn bộ dữ liệu ứng dụng đã lưu. Bạn cũng có thể xóa từng biên lai đã lưu ngay trong ứng dụng.</p>
         ),
       },
       {
-        h: "7. Bảo mật",
+        h: "6. Bảo mật",
         body: (
-          <p>Dữ liệu sử dụng không bao giờ rời khỏi điện thoại. Dữ liệu mà bộ SDK quảng cáo của Google gửi đi được mã hóa khi truyền (TLS).</p>
+          <p>Dữ liệu của bạn không bao giờ rời khỏi điện thoại, nên chúng tôi không lưu và không thể làm lộ dữ liệu đó.</p>
         ),
       },
       {
-        h: "8. Trẻ em",
+        h: "7. Trẻ em",
         body: (
           <p>Slipday không hướng tới trẻ em.</p>
         ),
       },
       {
-        h: "9. Thay đổi",
+        h: "8. Thay đổi",
         body: (
           <p>Nếu chính sách này thay đổi, chúng tôi sẽ cập nhật trang này và ngày hiệu lực.</p>
         ),
       },
       {
-        h: "10. Liên hệ",
+        h: "9. Liên hệ",
         body: (
           <p>Câu hỏi về quyền riêng tư: <a className="underline" href="mailto:hi@vochi.xyz">hi@vochi.xyz</a></p>
         ),
@@ -111,7 +96,7 @@ const COPY: Record<
       {
         h: "1. Short version",
         body: (
-          <p>App: Slipday (Android, package xyz.vochi.slipday). Slipday prints a receipt of your phone time during the work hours you set. Your usage history stays on your phone. We have no account system and no server, so we never receive it. The app shows optional ads from Google AdMob, and Google collects some device data for those ads.</p>
+          <p>App: Slipday (Android, package xyz.vochi.slipday). Slipday prints a receipt of your phone time during the work hours you set. Your usage history stays on your phone. We have no account system and no server, so we never receive it. The app has no ads, no analytics and no tracking SDK, so no data leaves your phone unless you share a receipt yourself.</p>
         ),
       },
       {
@@ -135,52 +120,37 @@ const COPY: Record<
         ),
       },
       {
-        h: "4. Ads (Google AdMob)",
-        body: (
-          <>
-            <p>Slipday shows optional rewarded ads from Google AdMob. For advertising, analytics and fraud prevention, Google may collect:</p>
-            <ul className="list-disc space-y-1 pl-5">
-              <li>your device's IP address, which gives an approximate location;</li>
-              <li>advertising and app set IDs;</li>
-              <li>how you interact with the ads;</li>
-              <li>crash and diagnostic data.</li>
-            </ul>
-            <p>Google explains this at <a className="underline" href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. In regions where consent is required, the app asks for it through Google's consent form. You can change your choice later in Settings → Ad privacy choices.</p>
-          </>
-        ),
-      },
-      {
-        h: "5. Notifications",
+        h: "4. Notifications",
         body: (
           <p>If you turn on the daily reminder, the phone shows a notification at the time you choose. The reminder is scheduled on the phone, not by a server.</p>
         ),
       },
       {
-        h: "6. Deleting your data",
+        h: "5. Deleting your data",
         body: (
           <p>There is no account to delete. Uninstalling Slipday removes everything it stored. You can also remove a single saved receipt inside the app.</p>
         ),
       },
       {
-        h: "7. Security",
+        h: "6. Security",
         body: (
-          <p>Your usage data never leaves the phone. Data that Google's ad SDK sends is encrypted in transit (TLS).</p>
+          <p>Your data never leaves the phone, so there is nothing for us to store or lose.</p>
         ),
       },
       {
-        h: "8. Children",
+        h: "7. Children",
         body: (
           <p>Slipday is not directed at children.</p>
         ),
       },
       {
-        h: "9. Changes",
+        h: "8. Changes",
         body: (
           <p>If this policy changes, we will update this page and its effective date.</p>
         ),
       },
       {
-        h: "10. Contact",
+        h: "9. Contact",
         body: (
           <p>Questions about privacy: <a className="underline" href="mailto:hi@vochi.xyz">hi@vochi.xyz</a></p>
         ),
